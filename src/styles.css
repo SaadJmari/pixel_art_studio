@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'DM Sans', sans-serif;
+  --font-mono: 'DM Mono', monospace;
+  --font-display: 'Space Grotesk', sans-serif;
+  --color-studio: #171727;
+  --color-panel: #222238;
+  --color-lilac: #b9a0ff;
+}
+
+@layer base {
+  body {
+    @apply m-0 min-w-[320px] min-h-screen bg-studio font-sans text-[#eeeaf5] antialiased;
+  }
+
+  button,
+  input {
+    font: inherit;
+  }
+}
